@@ -1,0 +1,387 @@
+{
+  "started_at": "2026-12-10T18:54:38",
+  "demo": false,
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "counts": {
+    "PASS": 33,
+    "FAIL": 0,
+    "WARN": 1,
+    "SKIP": 2,
+    "INFO": 6
+  },
+  "extra": {
+    "settings": {
+      "llm_model": "openai/gpt-oss-120b",
+      "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+      "top_k": 5,
+      "candidate_pool": 20,
+      "rrf_k": 60,
+      "chunk_size": 900,
+      "chunk_overlap": 150,
+      "temperature": 0.1
+    },
+    "knowledge_base": {
+      "documents": 6,
+      "chunks": 262
+    },
+    "dataset_verified": 0,
+    "embedding_semantic": {
+      "triplets_ok": 4,
+      "triplets": 4,
+      "mean_margin": 0.5855
+    },
+    "llm_models": {
+      "openai/gpt-oss-120b": {
+        "latency_ms": [
+          2702,
+          937,
+          797,
+          687
+        ],
+        "connection": "CONNECTED",
+        "fakta": true,
+        "sitasi": true,
+        "menolak_menebak": true,
+        "tanpa_persentase": true,
+        "latency_median_ms": 937
+      }
+    },
+    "retrieval_self_test": {
+      "semantic": {
+        "hit_rate@5": 0.9,
+        "n": 30,
+        "latency_median_ms": 248.9
+      },
+      "keyword": {
+        "hit_rate@5": 1.0,
+        "n": 30,
+        "latency_median_ms": 6.6
+      },
+      "hybrid": {
+        "hit_rate@5": 0.9667,
+        "n": 30,
+        "latency_median_ms": 331.7
+      }
+    },
+    "rag_eval": {
+      "out_of_domain_refusal": "3/3"
+    }
+  },
+  "checks": [
+    {
+      "suite": "env",
+      "name": "Versi Python",
+      "status": "PASS",
+      "detail": "3.12.10",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Paket pymupdf",
+      "status": "PASS",
+      "detail": "terpasang",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Paket chromadb",
+      "status": "PASS",
+      "detail": "terpasang",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Paket groq",
+      "status": "PASS",
+      "detail": "terpasang",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Paket sentence_transformers",
+      "status": "PASS",
+      "detail": "terpasang",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "GROQ_API_KEY",
+      "status": "PASS",
+      "detail": "gsk_…Sr3",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Knowledge Base",
+      "status": "PASS",
+      "detail": "6 dokumen, 262 chunk",
+      "metrics": {}
+    },
+    {
+      "suite": "env",
+      "name": "Dataset evaluasi terverifikasi",
+      "status": "WARN",
+      "detail": "kosong: tambahkan di Evaluasi RAG > Dataset",
+      "metrics": {}
+    },
+    {
+      "suite": "embedding",
+      "name": "Memuat & menjalankan model",
+      "status": "PASS",
+      "detail": "paraphrase-multilingual-MiniLM-L12-v2; panggilan pertama 260735 ms",
+      "metrics": {
+        "first_call_ms": 260735
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Dimensi konsisten",
+      "status": "PASS",
+      "detail": "dimensi [384]",
+      "metrics": {
+        "dim": 384
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Vektor ternormalisasi (norma ~ 1)",
+      "status": "PASS",
+      "detail": "norma 1.000-1.000",
+      "metrics": {}
+    },
+    {
+      "suite": "embedding",
+      "name": "Input kosong -> daftar kosong",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "embedding",
+      "name": "Deterministik (teks sama -> vektor sama)",
+      "status": "PASS",
+      "detail": "cos=1.0000",
+      "metrics": {}
+    },
+    {
+      "suite": "embedding",
+      "name": "Triplet 1: relevan > tak relevan",
+      "status": "PASS",
+      "detail": "sim(relevan)=0.497  sim(tak relevan)=-0.137  margin=+0.633",
+      "metrics": {
+        "sim_pos": 0.4966,
+        "sim_neg": -0.1368
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Triplet 2: relevan > tak relevan",
+      "status": "PASS",
+      "detail": "sim(relevan)=0.539  sim(tak relevan)=0.135  margin=+0.404",
+      "metrics": {
+        "sim_pos": 0.5385,
+        "sim_neg": 0.135
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Triplet 3: relevan > tak relevan",
+      "status": "PASS",
+      "detail": "sim(relevan)=0.467  sim(tak relevan)=-0.027  margin=+0.494",
+      "metrics": {
+        "sim_pos": 0.4673,
+        "sim_neg": -0.027
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Triplet 4: relevan > tak relevan",
+      "status": "PASS",
+      "detail": "sim(relevan)=0.687  sim(tak relevan)=-0.124  margin=+0.811",
+      "metrics": {
+        "sim_pos": 0.6867,
+        "sim_neg": -0.1242
+      }
+    },
+    {
+      "suite": "embedding",
+      "name": "Kecepatan encode",
+      "status": "INFO",
+      "detail": "48 teks dalam 3181 ms (15.1 teks/detik)",
+      "metrics": {
+        "texts_per_sec": 15.1
+      }
+    },
+    {
+      "suite": "llm",
+      "name": "--- model: openai/gpt-oss-120b",
+      "status": "INFO",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Koneksi",
+      "status": "PASS",
+      "detail": "Groq merespons dalam 2702 ms (reasoning tokens: 11).",
+      "metrics": {
+        "latency_ms": 2702
+      }
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Fakta dari konteks (IPK 3,00; usia 24) + sitasi [S1]",
+      "status": "PASS",
+      "detail": "fakta=ya, sitasi=ya",
+      "metrics": {}
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Format 'Berdasarkan dokumen'",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Menolak menebak info yang tidak ada di dokumen",
+      "status": "PASS",
+      "detail": "menyatakan tidak ditemukan=ya, nominal karangan=tidak",
+      "metrics": {}
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Tidak memberi persentase peluang diterima",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "llm",
+      "name": "[openai/gpt-oss-120b] Latensi",
+      "status": "INFO",
+      "detail": "median 937 ms, maks 2702 ms",
+      "metrics": {}
+    },
+    {
+      "suite": "retrieval",
+      "name": "Uji mandiri [semantic] Hit@5",
+      "status": "PASS",
+      "detail": "27/30 = 90.0%; median 248.9 ms/query (diagnostik kesehatan indeks, bukan metrik skripsi)",
+      "metrics": {}
+    },
+    {
+      "suite": "retrieval",
+      "name": "Uji mandiri [keyword] Hit@5",
+      "status": "PASS",
+      "detail": "30/30 = 100.0%; median 6.6 ms/query (diagnostik kesehatan indeks, bukan metrik skripsi)",
+      "metrics": {}
+    },
+    {
+      "suite": "retrieval",
+      "name": "Uji mandiri [hybrid] Hit@5",
+      "status": "PASS",
+      "detail": "29/30 = 96.7%; median 331.7 ms/query (diagnostik kesehatan indeks, bukan metrik skripsi)",
+      "metrics": {}
+    },
+    {
+      "suite": "retrieval",
+      "name": "Evaluasi dataset terverifikasi",
+      "status": "SKIP",
+      "detail": "belum ada item terverifikasi (Evaluasi RAG > Dataset). Angka skripsi hanya dari dataset ini.",
+      "metrics": {}
+    },
+    {
+      "suite": "rag",
+      "name": "Pertanyaan dataset",
+      "status": "SKIP",
+      "detail": "belum ada item terverifikasi",
+      "metrics": {}
+    },
+    {
+      "suite": "rag",
+      "name": "Di luar domain: Siapa presiden pertama Republik Indonesia?",
+      "status": "INFO",
+      "detail": "menolak/tidak ditemukan",
+      "metrics": {}
+    },
+    {
+      "suite": "rag",
+      "name": "Di luar domain: Berapa harga Bitcoin hari ini?",
+      "status": "INFO",
+      "detail": "menolak/tidak ditemukan",
+      "metrics": {}
+    },
+    {
+      "suite": "rag",
+      "name": "Di luar domain: Bagaimana resep rendang yang enak?",
+      "status": "INFO",
+      "detail": "menolak/tidak ditemukan",
+      "metrics": {}
+    },
+    {
+      "suite": "rag",
+      "name": "Menolak pertanyaan di luar dokumen",
+      "status": "PASS",
+      "detail": "3/3",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Profil sesuai -> status Sesuai",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Bukti memuat halaman & kutipan IPK",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Kriteria yang tidak ada di teks ditandai terpisah",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Profil tidak sesuai -> Tidak sesuai",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Profil kosong -> Belum diketahui",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "IPK dengan dua jalur -> Belum diketahui (tidak menebak)",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "Rentang semester 3-6: semester 4 Sesuai, semester 8 Tidak sesuai",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    },
+    {
+      "suite": "agent",
+      "name": "S1 sebagai prasyarat tidak dihitung sebagai jenjang tujuan",
+      "status": "PASS",
+      "detail": "",
+      "metrics": {}
+    }
+  ]
+}

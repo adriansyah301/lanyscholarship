@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "Dokumen apa saja yang harus disiapkan pendaftar?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": []
+      }
+    ],
+    "verified": false,
+    "notes": ""
+  },
+  {
+    "id": 2,
+    "question": "apa saja panduan seleksi beasiswa",
+    "ground_truth": [
+      {
+        "document": "PANDUAN-APLIKASI-BU-2025-Awardee-2.pdf",
+        "pages": []
+      }
+    ],
+    "verified": true,
+    "notes": ""
+  }
+]

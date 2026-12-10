@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.log*
+storage/history/*.json
+storage/profile.json
+data/settings.json
+data/documents/*.pdf
+data/documents/registry.json
+database/chromadb/*
+!database/chromadb/.gitkeep
