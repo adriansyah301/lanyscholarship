@@ -1,26 +1,535 @@
 [
   {
     "id": 1,
-    "question": "Dokumen apa saja yang harus disiapkan pendaftar?",
+    "question": "Siapa saja lulusan yang bisa mendaftar KIP Kuliah 2026?",
     "ground_truth": [
       {
         "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
-        "pages": []
+        "pages": [
+          11
+        ]
       }
     ],
     "verified": false,
-    "notes": ""
+    "notes": "Jawaban acuan: Lulusan SMA/SMK/sederajat tahun berjalan atau maksimal 2 tahun sebelumnya."
   },
   {
     "id": 2,
-    "question": "apa saja panduan seleksi beasiswa",
+    "question": "Bagaimana urutan prioritas ekonomi penerima KIP Kuliah 2026?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: 1) Pemegang KIP di DTSEN maks. desil 4 lulus SNBP/SNBT; 2) sama, lulus Mandiri; 3) miskin/rentan miskin dengan bukti pendapatan atau SKTM."
+  },
+  {
+    "id": 3,
+    "question": "Berapa bantuan biaya hidup KIP Kuliah per bulan?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          15
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Lima klaster: Rp800.000, Rp950.000, Rp1.100.000, Rp1.250.000, Rp1.400.000."
+  },
+  {
+    "id": 4,
+    "question": "Biaya apa saja yang tidak ditanggung KIP Kuliah?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Jas almamater/baju praktikum, asrama, KKN/PKL/magang, kegiatan mandiri, wisuda."
+  },
+  {
+    "id": 5,
+    "question": "Berapa semester maksimal KIP Kuliah untuk program Sarjana dan Diploma Tiga?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          16
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Sarjana 8 semester, D3 6 semester."
+  },
+  {
+    "id": 6,
+    "question": "Kapan periode pendaftaran akun KIP Kuliah 2026?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: 3 Februari - 31 Oktober 2026."
+  },
+  {
+    "id": 7,
+    "question": "Data apa yang harus valid untuk membuat akun KIP Kuliah?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          19
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: NIK, NISN, NPSN, serta email aktif."
+  },
+  {
+    "id": 8,
+    "question": "Siapa yang dibebaskan dari biaya pendaftaran UTBK-SNBT lewat KIP Kuliah?",
+    "ground_truth": [
+      {
+        "document": "Pedoman-Pendaftaran-KIP-Kuliah-2026-v1-0_5108cb.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Pelamar terdaftar di SIM KIP Kuliah, pemegang KIP, ada di DTSEN dan 10% kesejahteraan terendah."
+  },
+  {
+    "id": 9,
+    "question": "Siapa saja sasaran penerima beasiswa ADik 2026?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Orang asli Papua, mahasiswa Daerah Khusus, anak Pekerja Migran Indonesia, penyandang disabilitas."
+  },
+  {
+    "id": 10,
+    "question": "Apa saja keunggulan yang diterima penerima beasiswa ADik?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Biaya pendidikan, biaya hidup bulanan, transportasi (asal Papua), biaya hidup sementara, biaya kedaruratan."
+  },
+  {
+    "id": 11,
+    "question": "Apakah penerima beasiswa lain dari APBN boleh mendaftar ADik?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          13
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Tidak; syaratnya tidak sedang menerima bantuan lain dari APBN."
+  },
+  {
+    "id": 12,
+    "question": "Berapa nilai rapor minimal untuk mendaftar ADik?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Rata-rata minimal 75."
+  },
+  {
+    "id": 13,
+    "question": "Berapa pilihan perguruan tinggi dan program studi pada pendaftaran ADik?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Paling banyak 2 PT, masing-masing 2 program studi."
+  },
+  {
+    "id": 14,
+    "question": "Apa kriteria siswa dari wilayah Papua untuk beasiswa ADik?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Orang asli Papua dengan rekomendasi dinas pendidikan, atau penerima ADEM Papua di provinsi yang ditentukan."
+  },
+  {
+    "id": 15,
+    "question": "Kapan periode pendaftaran online beasiswa ADik 2026?",
+    "ground_truth": [
+      {
+        "document": "Pedoman Pendaftaran ADik 2026 v1.0_lowres.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: 27 Februari - 22 Mei 2026."
+  },
+  {
+    "id": 16,
+    "question": "Berapa IPK minimal mahasiswa S1 on-going untuk Beasiswa Unggulan Masyarakat Berprestasi?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: 2,75 skala 4."
+  },
+  {
+    "id": 17,
+    "question": "Skor UKBI berapa yang disyaratkan Beasiswa Unggulan Masyarakat Berprestasi jenjang S1?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: UKBI Paket 1, minimal Madya (482-577)."
+  },
+  {
+    "id": 18,
+    "question": "Apa tema dan panjang esai Beasiswa Unggulan jenjang S1?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Pengembangan SDM Menuju Indonesia Emas 2045; 1.000-1.500 kata."
+  },
+  {
+    "id": 19,
+    "question": "Berapa batas usia mahasiswa baru S2 Beasiswa Unggulan Masyarakat Berprestasi?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Belum memasuki 32 tahun per 31 Desember tahun pendaftaran."
+  },
+  {
+    "id": 20,
+    "question": "Berapa lama Beasiswa Unggulan diberikan untuk jenjang magister?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          19
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Paling lama 4 semester."
+  },
+  {
+    "id": 21,
+    "question": "Apa saja komponen Beasiswa Unggulan bagi Penyandang Disabilitas?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          19
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Biaya pendidikan, hidup, buku, penelitian, dan hidup pendamping."
+  },
+  {
+    "id": 22,
+    "question": "Dokumen apa yang membuktikan status disabilitas pendaftar Beasiswa Unggulan?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          13
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Surat keterangan dari dokter, ahli, dan/atau lembaga relevan."
+  },
+  {
+    "id": 23,
+    "question": "Dalam kondisi apa penerima Beasiswa Unggulan dapat mengambil cuti pendidikan?",
+    "ground_truth": [
+      {
+        "document": "PEDOMAN-BU-MAPRES-DISABILITAS_FINAL.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Sakit >1 bulan, bencana alam >1 bulan, pelatihan/lomba internasional, atau pendidikan luar negeri >1 bulan."
+  },
+  {
+    "id": 24,
+    "question": "Bagaimana langkah awal membuat akun pendaftaran Beasiswa Unggulan?",
     "ground_truth": [
       {
         "document": "PANDUAN-APLIKASI-BU-2025-Awardee-2.pdf",
-        "pages": []
+        "pages": [
+          2
+        ]
       }
     ],
-    "verified": true,
-    "notes": ""
+    "verified": false,
+    "notes": "Jawaban acuan: Buka situs Beasiswa Unggulan, pilih menu Pendaftaran, klik Daftar Disini."
+  },
+  {
+    "id": 25,
+    "question": "Username apa yang dipakai untuk login aplikasi Beasiswa Unggulan?",
+    "ground_truth": [
+      {
+        "document": "PANDUAN-APLIKASI-BU-2025-Awardee-2.pdf",
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: NIK."
+  },
+  {
+    "id": 26,
+    "question": "Apakah berkas usulan Beasiswa Unggulan masih bisa diubah setelah diajukan?",
+    "ground_truth": [
+      {
+        "document": "PANDUAN-APLIKASI-BU-2025-Awardee-2.pdf",
+        "pages": [
+          12
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Tidak bisa setelah di-submit."
+  },
+  {
+    "id": 27,
+    "question": "Apa saja kriteria pendaftar Beasiswa LPDP SHARE?",
+    "ground_truth": [
+      {
+        "document": "Shere_LPDP.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Umum; CPNS/PNS/TNI/POLRI; Afirmasi (Papua, Daerah Afirmasi, Prasejahtera, Disabilitas)."
+  },
+  {
+    "id": 28,
+    "question": "Apakah lulusan S2 boleh mendaftar lagi Beasiswa SHARE jenjang magister?",
+    "ground_truth": [
+      {
+        "document": "Shere_LPDP.pdf",
+        "pages": [
+          4
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Tidak diizinkan."
+  },
+  {
+    "id": 29,
+    "question": "Berapa skor IELTS minimal Beasiswa SHARE untuk magister luar negeri kriteria umum?",
+    "ground_truth": [
+      {
+        "document": "Shere_LPDP.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: IELTS 6,5."
+  },
+  {
+    "id": 30,
+    "question": "Apa saja isi minimal LoA yang diterima LPDP untuk Beasiswa SHARE?",
+    "ground_truth": [
+      {
+        "document": "Shere_LPDP.pdf",
+        "pages": [
+          15
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Nama lengkap, jenjang, program studi, dan waktu mulai studi."
+  },
+  {
+    "id": 31,
+    "question": "Apa yang dimaksud program double degree dan joint degree LPDP?",
+    "ground_truth": [
+      {
+        "document": "program_double_degree LPDP.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Double degree: dua gelar dari dua PT; joint degree: satu gelar lewat kerja sama dua PT."
+  },
+  {
+    "id": 32,
+    "question": "Bagaimana cara memilih skema double degree pada aplikasi LPDP?",
+    "ground_truth": [
+      {
+        "document": "program_double_degree LPDP.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Memilih program beasiswa, skema studi, negara, universitas, dan program studi sesuai daftar."
+  },
+  {
+    "id": 33,
+    "question": "Program double degree magister Sains Agribisnis IPB bermitra dengan universitas luar negeri apa?",
+    "ground_truth": [
+      {
+        "document": "program_double_degree LPDP.pdf",
+        "pages": [
+          4
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Georg-August-University Goettingen, Jerman."
+  },
+  {
+    "id": 34,
+    "question": "Apa fokus bidang Beasiswa STEM Industri Strategis LPDP?",
+    "ground_truth": [
+      {
+        "document": "public_policy_file_1782954575.pdf",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Kesehatan, pangan, digitalisasi (AI dan semikonduktor), hilirisasi, pertahanan, manufaktur maju, energi, maritim, dan sektor pendukung."
+  },
+  {
+    "id": 35,
+    "question": "Apa saja komponen Dana Pendukung Beasiswa STEM Industri Strategis?",
+    "ground_truth": [
+      {
+        "document": "public_policy_file_1782954575.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Transportasi, visa, asuransi kesehatan, kedatangan, hidup bulanan, lomba internasional, tunjangan keluarga (doktor), darurat."
+  },
+  {
+    "id": 36,
+    "question": "Apa akibatnya jika penerima Beasiswa STEM Industri Strategis tidak melaporkan kelulusan?",
+    "ground_truth": [
+      {
+        "document": "public_policy_file_1782954575.pdf",
+        "pages": [
+          4
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Wajib mengembalikan dana LPDP yang telah dibayarkan."
+  },
+  {
+    "id": 37,
+    "question": "Berapa batas usia pendaftar doktor Beasiswa STEM Industri Strategis bidang kewirausahaan dan industri kreatif?",
+    "ground_truth": [
+      {
+        "document": "public_policy_file_1782954575.pdf",
+        "pages": [
+          15
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: Paling tinggi 40 tahun."
+  },
+  {
+    "id": 38,
+    "question": "Berapa IPK S1 minimal pendaftar magister Beasiswa STEM Industri Strategis bidang kewirausahaan dan industri kreatif?",
+    "ground_truth": [
+      {
+        "document": "public_policy_file_1782954575.pdf",
+        "pages": [
+          15
+        ]
+      }
+    ],
+    "verified": false,
+    "notes": "Jawaban acuan: 2,50 skala 4."
   }
 ]
